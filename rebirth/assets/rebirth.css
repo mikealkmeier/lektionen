@@ -1,0 +1,28 @@
+/* Komponenten für das Thema Rebirth (Sokrates). Ergänzt ../../assets/kurs.css. */
+
+/* Sechseck-Skizzen: <use href="#hex" class="hex-blau"> mit Textlabel .hex-text */
+.hex-blau { fill: #3a86c0; }
+.hex-pink { fill: #c9507a; }
+.hex-beige { fill: #d8c4a0; }
+.hex-leer { fill: currentColor; fill-opacity: .08; }
+.hex-burg { fill: currentColor; fill-opacity: .18; }
+.hex-neu { stroke: var(--accent); stroke-width: 3; stroke-dasharray: 5 3; }
+.hex-text { font: 600 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+
+/* Trainer (siedlungstrainer.js, burgtrainer.js): gemeinsamer Rahmen .trainer */
+.trainer { font-family: var(--sans); font-size: 1rem; border: 1px solid var(--rule); border-radius: 4px; padding: 1rem; margin: 1.5rem 0; }
+.trainer .optionen { display: flex; gap: 1rem; flex-wrap: wrap; color: var(--muted); font-size: .9rem; }
+.trainer svg { display: block; width: 100%; max-width: 14rem; height: auto; margin: .8rem auto; color: var(--text); }
+.trainer .lage { margin: .3rem 0 .8rem; }
+.trainer .eingaben { display: flex; gap: 1rem; flex-wrap: wrap; margin: .5rem 0; }
+.trainer .eingaben label { display: flex; align-items: center; gap: .4rem; }
+.trainer input[type=number] { width: 4.5rem; font: inherit; padding: .3rem .4rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); color: var(--text); }
+.trainer .knoepfe { display: flex; gap: .6rem; flex-wrap: wrap; margin-top: .6rem; }
+.trainer button { font: inherit; padding: .45rem 1rem; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 4px; cursor: pointer; }
+.trainer .rueckmeldung { margin-top: .7rem; min-height: 1.4em; }
+.trainer .richtig { color: var(--ok); }
+.trainer .falsch { color: var(--fail); }
+.trainer .erklaerung { margin: .4rem 0 0; padding: .6rem .8rem; background: var(--box); border-radius: 4px; font-size: .95rem; }
+.trainer .stand { color: var(--muted); font-size: .9rem; margin-top: .6rem; }
+.trainer .punkt { display: inline-block; width: .8em; height: .8em; border-radius: 50%; vertical-align: -.05em; }
+@media print { .trainer { display: none; } }

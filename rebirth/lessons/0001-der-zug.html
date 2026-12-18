@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ein Plättchen, ein Feld</title>
+<link rel="stylesheet" href="../../assets/kurs.css">
+<link rel="stylesheet" href="../assets/rebirth.css">
+</head>
+<body>
+<main>
+  <h1>Ein Plättchen, ein Feld</h1>
+  <p class="untertitel">Rebirth · Lektion 1 · Der Zug in der Schottland-Variante, Legeregeln und Anlagen</p>
+
+  <div class="kasten ziel">
+    <p>Du erklärst in einer Minute, wie ein Zug abläuft, wohin ein Plättchen darf und wie viele Punkte eine Nahrungs- oder Energie-Anlage bringt.</p>
+  </div>
+
+  <p>Alle Regeln hier stammen aus der offiziellen deutschen <a href="https://frostedgames.de/wp-content/uploads/2025/06/Rebirth_Rulebook_Schottland_WEB.pdf">Anleitung Schottland</a> von Frosted Games, Seiten 2 und 3. Die Anleitung selbst rät: In der ersten Partie spielt ihr die Schottland-Seite.</p>
+
+  <h2>Der Zug in drei Schritten</h2>
+  <p>Ihr spielt im Uhrzeigersinn. Wer dran ist, macht genau das (S. 2):</p>
+  <ol class="schritte">
+    <li><strong>Plättchen platzieren.</strong> Du hast immer genau <strong>ein</strong> Plättchen auf der Hand. Es kommt offen auf ein freies Sechseckfeld.</li>
+    <li><strong>Plättchen werten.</strong> Punkte gibt es sofort, auf der Punkteleiste.</li>
+    <li><strong>Plättchen nachziehen.</strong> Eins aus deinem verdeckten persönlichen Vorrat. Dann ist der Nächste dran.</li>
+  </ol>
+  <p>Du entscheidest also nie, <em>welches</em> Plättchen du legst, nur <em>wohin</em>. Das macht die Züge kurz.</p>
+
+  <h2>Drei Arten von Plättchen</h2>
+  <p>Jede Farbe hat 36 Plättchen: 12 Nahrungs-Anlagen, 12 Energie-Anlagen und 12 Siedlungen mit einem bis vier Siedlungssymbolen (S. 1). Das Symbol auf dem Plättchen muss zum Feld passen (S. 2):</p>
+  <div class="tabelle"><table>
+    <thead><tr><th>Plättchen</th><th>darf auf …</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Nahrungs-Anlage</strong></td><td>ein Feld mit Nahrungssymbol oder ein <strong>leeres Feld</strong> (Feld ohne Symbol)</td></tr>
+      <tr><td><strong>Energie-Anlage</strong></td><td>ein Feld mit Energiesymbol oder ein leeres Feld</td></tr>
+      <tr><td><strong>Siedlung</strong></td><td><strong>nur</strong> ein Feld mit Siedlungssymbol</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><strong>Nie</strong> auf Kathedralen, Burgen oder Wasser.</li>
+    <li><strong>Notfall:</strong> Ist für eine Energie-Anlage kein Energiefeld und kein leeres Feld mehr frei, darf sie auf ein Nahrungsfeld. Umgekehrt genauso.</li>
+  </ul>
+
+  <h2>Anlagen werten: Gruppen zählen</h2>
+  <p>Legst du eine Nahrungs- oder Energie-Anlage, bekommst du <strong>1 Punkt für jedes Plättchen ihrer Gruppe</strong>, das neue mitgezählt. Eine Gruppe sind benachbarte Plättchen <strong>derselben Art und derselben Farbe</strong>. Ein einzelnes Plättchen ist schon eine Gruppe (S. 3).</p>
+  <div class="skizzen">
+    <figure class="skizze">
+      <svg viewBox="0 0 280 80" role="img" aria-label="Reihe aus vier Sechsecken: zwei blaue Energie-Anlagen, daneben die neue blaue Energie-Anlage, daneben eine beige Energie-Anlage">
+        <defs><polygon id="hex" points="0,-28 24.2,-14 24.2,14 0,28 -24.2,14 -24.2,-14"/></defs>
+        <use href="#hex" x="40" y="40" class="hex-blau"/><text x="40" y="40" class="hex-text" fill="#fff">E</text>
+        <use href="#hex" x="88.5" y="40" class="hex-blau"/><text x="88.5" y="40" class="hex-text" fill="#fff">E</text>
+        <use href="#hex" x="137" y="40" class="hex-blau hex-neu"/><text x="137" y="40" class="hex-text" fill="#fff">E</text>
+        <use href="#hex" x="185.5" y="40" class="hex-beige"/><text x="185.5" y="40" class="hex-text" fill="#3b3326">E</text>
+        <use href="#hex" x="234" y="40" class="hex-leer"/>
+      </svg>
+      <figcaption>Blau legt die gestrichelte Energie-Anlage: Gruppe aus 3 → 3 Punkte. Die beige zählt nicht mit.</figcaption>
+    </figure>
+    <figure class="skizze">
+      <svg viewBox="0 0 280 80" role="img" aria-label="Reihe aus Sechsecken: blaue Nahrungs-Anlage, daneben die neue blaue Energie-Anlage, daneben eine beige Energie-Anlage">
+        <use href="#hex" x="40" y="40" class="hex-leer"/>
+        <use href="#hex" x="88.5" y="40" class="hex-blau"/><text x="88.5" y="40" class="hex-text" fill="#fff">N</text>
+        <use href="#hex" x="137" y="40" class="hex-blau hex-neu"/><text x="137" y="40" class="hex-text" fill="#fff">E</text>
+        <use href="#hex" x="185.5" y="40" class="hex-beige"/><text x="185.5" y="40" class="hex-text" fill="#3b3326">E</text>
+        <use href="#hex" x="234" y="40" class="hex-leer"/>
+      </svg>
+      <figcaption>Andere Art (N) und andere Farbe (beige) bilden keine Gruppe: 1 Punkt.</figcaption>
+    </figure>
+  </div>
+  <p class="randnotiz">E = Energie-Anlage, N = Nahrungs-Anlage. Auf dem echten Plan sind die Felder anders angeordnet. Die Skizzen zeigen nur, wer zur Gruppe gehört.</p>
+  <p>Siedlungen bringen erst Punkte, wenn ihr Gebiet voll ist. Das kommt in Lektion 2.</p>
+
+  <h2>Was anders ist als bei Carcassonne</h2>
+  <p>Wer Carcassonne kennt, bringt Gewohnheiten mit. Diese vier stimmen hier nicht:</p>
+  <div class="tabelle"><table>
+    <thead><tr><th>Carcassonne</th><th>Rebirth</th></tr></thead>
+    <tbody>
+      <tr><td>Plättchen muss an liegende Plättchen anschließen</td><td><strong>Keine Anlegepflicht.</strong> Jedes freie, passende Feld ist erlaubt.</td></tr>
+      <tr><td>Städte und Straßen baut ihr selbst</td><td>Die Siedlungsgebiete sind auf dem Plan <strong>vorgedruckt</strong>.</td></tr>
+      <tr><td>Gebiete gehören dem, der die meisten Gefolgsleute hat</td><td>Anlagen-Gruppen zählen nur <strong>eigene</strong> Plättchen gleicher Art.</td></tr>
+      <tr><td>Man zieht und legt sofort</td><td>Man legt das Plättchen, das man seit dem letzten Zug auf der Hand hat, und kann den Zug also schon vorher planen.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="randnotiz">Die Gegenüberstellung ist eine Erklärhilfe, keine Regel aus der Anleitung.</p>
+
+  <hr>
+
+  <h2>Übung: Was gilt?</h2>
+  <p>Antworte, ohne nach oben zu scrollen.</p>
+  <form class="quiz" data-hinweis="Noch nicht. Denk an Symbol, Art und Farbe und versuch es noch einmal.">
+    <fieldset data-richtig="b">
+      <legend>1. Wie viele Plättchen hast du in deinem Zug auf der Hand?</legend>
+      <label><input type="radio" name="q1" value="a"> Drei, du wählst eins davon aus</label>
+      <label><input type="radio" name="q1" value="b"> Eins, du ziehst erst danach nach</label>
+      <label><input type="radio" name="q1" value="c"> Zwei, eins davon bleibt geheim liegen</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Platzieren, werten, nachziehen. Die Wahl liegt nur im Ort. Die zwei geheimen Plättchen aus dem Aufbau sind etwas anderes, sie kommen in dieser Partie gar nicht ins Spiel (Lektion 4).</p>
+    </fieldset>
+
+    <fieldset data-richtig="c">
+      <legend>2. Muss dein Plättchen an ein schon liegendes Plättchen grenzen?</legend>
+      <label><input type="radio" name="q2" value="a"> Ja, immer an ein eigenes Plättchen</label>
+      <label><input type="radio" name="q2" value="b"> Ja, an irgendein schon liegendes Plättchen</label>
+      <label><input type="radio" name="q2" value="c"> Nein, jedes freie passende Feld geht</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Die Anleitung verlangt nur ein unbesetztes Feld mit passendem Symbol. Das ist der größte Unterschied zu Carcassonne und gehört an den Anfang jeder Erklärung.</p>
+    </fieldset>
+
+    <fieldset data-richtig="a">
+      <legend>3. Wohin darfst du eine Nahrungs-Anlage legen?</legend>
+      <label><input type="radio" name="q3" value="a"> Auf Nahrungsfelder oder Felder ohne Symbol</label>
+      <label><input type="radio" name="q3" value="b"> Auf jedes freie Feld des Spielplans</label>
+      <label><input type="radio" name="q3" value="c"> Nur auf Felder mit einem Nahrungssymbol</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Leere Felder nehmen beide Anlagen-Arten. Siedlungsfelder, Burgen, Kathedralen und Wasser nicht.</p>
+    </fieldset>
+
+    <fieldset data-richtig="a">
+      <legend>4. Du legst eine Energie-Anlage an zwei eigene, zusammenhängende Energie-Anlagen. Punkte?</legend>
+      <label><input type="radio" name="q4" value="a"> 3 Punkte</label>
+      <label><input type="radio" name="q4" value="b"> 2 Punkte</label>
+      <label><input type="radio" name="q4" value="c"> 1 Punkt</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Die Gruppe hat jetzt 3 Plättchen, das neue zählt mit.</p>
+    </fieldset>
+
+    <fieldset data-richtig="c">
+      <legend>5. Du legst eine Energie-Anlage nur neben deine eigene Nahrungs-Anlage. Punkte?</legend>
+      <label><input type="radio" name="q5" value="a"> 2 Punkte</label>
+      <label><input type="radio" name="q5" value="b"> 0 Punkte</label>
+      <label><input type="radio" name="q5" value="c"> 1 Punkt</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Nahrung und Energie bilden zusammen keine Gruppe. Aber ein einzelnes Plättchen ist schon eine Gruppe, also nie 0.</p>
+    </fieldset>
+
+    <fieldset data-richtig="b">
+      <legend>6. Du legst eine Energie-Anlage neben die Energie-Anlage einer Mitspielerin. Punkte?</legend>
+      <label><input type="radio" name="q6" value="a"> 2 Punkte für eine gemeinsame Gruppe</label>
+      <label><input type="radio" name="q6" value="b"> 1 Punkt für dein eigenes Plättchen</label>
+      <label><input type="radio" name="q6" value="c"> 0 Punkte, ihre Gruppe ist älter</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Gruppen gibt es nur in einer Farbe. Das ist Beispiel A auf Seite 3 der Anleitung.</p>
+    </fieldset>
+
+    <fieldset data-richtig="c">
+      <legend>7. Du hast zwei getrennte Energie-Gruppen mit 2 und 1 Plättchen. Dein neues Plättchen verbindet beide. Punkte?</legend>
+      <label><input type="radio" name="q7" value="a"> 2 Punkte</label>
+      <label><input type="radio" name="q7" value="b"> 3 Punkte</label>
+      <label><input type="radio" name="q7" value="c"> 4 Punkte</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Gezählt wird die Gruppe, die nach dem Legen besteht: 2 + 1 + das neue = 4. Lücken zwischen eigenen Gruppen zu schließen, lohnt sich also.</p>
+    </fieldset>
+
+    <fieldset data-richtig="a">
+      <legend>8. Du hast eine Energie-Anlage. Kein Energiefeld und kein leeres Feld ist mehr frei. Was tust du?</legend>
+      <label><input type="radio" name="q8" value="a"> Auf ein freies Nahrungsfeld legen</label>
+      <label><input type="radio" name="q8" value="b"> Zurück in die Schachtel legen</label>
+      <label><input type="radio" name="q8" value="c"> Auf ein freies Siedlungsfeld legen</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Die Ausnahme auf Seite 2: Energie darf dann auf Nahrung und umgekehrt. Siedlungsfelder bleiben immer den Siedlungen vorbehalten.</p>
+    </fieldset>
+
+    <fieldset data-richtig="b">
+      <legend>9. Wohin darf eine Siedlung?</legend>
+      <label><input type="radio" name="q9" value="a"> Auf jedes Feld ohne ein Symbol</label>
+      <label><input type="radio" name="q9" value="b"> Nur auf ein Feld mit Siedlungssymbol</label>
+      <label><input type="radio" name="q9" value="c"> Nur neben eine Siedlung gleicher Farbe</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Siedlungen haben keine Ausweichregel. Wie sie Punkte bringen, kommt in Lektion 2.</p>
+    </fieldset>
+
+    <p class="ergebnis" aria-live="polite"></p>
+  </form>
+
+  <div class="kasten">
+    <p><strong>Sag es laut.</strong> Leg die Schottland-Seite auf den Tisch und erkläre einem leeren Stuhl, ohne auf den <a href="../reference/schottland-spickzettel.html">Spickzettel</a> zu schauen:</p>
+    <ol>
+      <li>Wie läuft ein Zug ab?</li>
+      <li>Wohin darf jede der drei Plättchenarten? Zeig auf dem Plan je ein Beispielfeld.</li>
+      <li>Wie viele Punkte bringt eine Anlage?</li>
+    </ol>
+    <p>Wenn du bei einer Frage stockst, lies nur diese Stelle nach und fang danach von vorn an.</p>
+  </div>
+
+  <div class="kasten quelle">
+    <p><a href="https://frostedgames.de/wp-content/uploads/2025/06/Rebirth_Rulebook_Schottland_WEB.pdf">Anleitung Schottland (Frosted Games)</a>, Seiten 2 und 3. Es sind nur vier Seiten mit vielen Bildbeispielen. Lies sie einmal ganz, mit dem Spielplan vor dir.</p>
+  </div>
+
+  <p class="fragen">Ist eine Stelle unklar, oder taucht am Tisch eine Frage auf, die hier nicht beantwortet wird? Frag Sokrates.</p>
+
+  <nav class="lektion">
+    <a href="../../index.html">← Alle Lektionen</a>
+    <a href="0002-siedlungen.html">Lektion 2: Wer abschließt, verliert den Gleichstand →</a>
+  </nav>
+</main>
+<script src="../../assets/quiz.js"></script>
+</body>
+</html>

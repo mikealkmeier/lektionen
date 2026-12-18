@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vom leeren Tisch zum Sieg</title>
+<link rel="stylesheet" href="../../assets/kurs.css">
+<link rel="stylesheet" href="../assets/rebirth.css">
+<style>
+  .checkliste { list-style: none; padding-left: 0; font-family: var(--sans); font-size: 1rem; }
+  .checkliste li { margin: .45rem 0; }
+  .checkliste label { display: flex; gap: .6rem; align-items: baseline; cursor: pointer; }
+  .checkliste input:checked + span { color: var(--muted); text-decoration: line-through; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vom leeren Tisch zum Sieg</h1>
+  <p class="untertitel">Rebirth · Lektion 4 · Aufbau zu zweit, Spielende, Schlusswertung und der Ablauf zum Erklären</p>
+
+  <div class="kasten ziel">
+    <p>Du baust eine Partie zu zweit ohne Anleitung auf, rechnest die Schlusswertung und erklärst das ganze Spiel in einer festen Reihenfolge.</p>
+  </div>
+
+  <h2>Erst kurz zurück</h2>
+  <p>Zwei Fragen zu <a href="0003-burgen-und-kathedralen.html">Lektion 3</a>. Antworte aus dem Gedächtnis.</p>
+  <form class="quiz" data-hinweis="Noch nicht. Erst Plättchen zählen, dann Anlagen. Bei Missionen ist es anders.">
+    <fieldset data-richtig="a">
+      <legend>A. Pink besitzt eine Burg, daneben liegt eine Anlage von Pink. Blau legt eine Siedlung dazu.</legend>
+      <label><input type="radio" name="w1" value="a"> Pink behält sie, Blau verliert Gleichstand</label>
+      <label><input type="radio" name="w1" value="b"> Blau übernimmt, das neue Plättchen zählt</label>
+      <label><input type="radio" name="w1" value="c"> Niemand, die Burg wird wieder frei</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>1 zu 1 bei den Plättchen. Bei den Anlagen steht es 0 zu 1 gegen Blau, also verliert Blau den Gleichstand.</p>
+    </fieldset>
+    <fieldset data-richtig="c">
+      <legend>B. Deine Mission heißt „Meiste Häfen“. Am Ende hat Pink genauso viele Häfen wie du.</legend>
+      <label><input type="radio" name="w2" value="a"> Nicht erfüllt, ein Gleichstand zählt nicht</label>
+      <label><input type="radio" name="w2" value="b"> Nur wer abschließt, bekommt die Punkte</label>
+      <label><input type="radio" name="w2" value="c"> Erfüllt, Gleichstand reicht für die Mission</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Bei Missionen reicht der Gleichstand. „Wer abschließt, verliert“ gilt nur für Siedlungen.</p>
+    </fieldset>
+  </form>
+
+  <h2>Aufbau zu zweit</h2>
+  <p>So steht es auf Seite 2 der Anleitung. Hak die Schritte beim ersten Aufbau am Tisch ab. Gespeichert wird nichts.</p>
+  <ol class="checkliste">
+    <li><label><input type="checkbox"><span><strong>Spielplan</strong> in die Mitte, Schottland-Seite nach oben.</span></label></li>
+    <li><label><input type="checkbox"><span><strong>Missionskarten Schottland</strong> mischen, als Stapel auf den Platz auf dem Plan.</span></label></li>
+    <li><label><input type="checkbox"><span>Jede Person wählt eine <strong>Farbe</strong> und setzt ihren Punktemarker auf das Feld 0 der Punkteleiste.</span></label></li>
+    <li><label><input type="checkbox"><span>Jede Person nimmt alle <strong>Burgen und Kathedralen</strong> ihrer Farbe und legt ihren 100er-Punktemarker mit der Rückseite nach oben vor sich.</span></label></li>
+    <li><label><input type="checkbox"><span><strong>Nur zu zweit:</strong> 32 Plättchen einer unbenutzten Farbe verdeckt auf die markierten Felder des Plans legen. Welche Felder das sind, zeigt das Bild auf Seite 2.</span></label></li>
+    <li><label><input type="checkbox"><span>Jede Person nimmt alle 36 <strong>Plättchen</strong> ihrer Farbe, legt sie verdeckt als Haufen vor sich und mischt sie.</span></label></li>
+    <li><label><input type="checkbox"><span>Jede Person zieht <strong>2 Plättchen</strong>, schaut sie an und legt sie verdeckt zu ihrem 200er/300er-Punktemarker. Sie bleiben in dieser Partie aus dem Spiel. Der Rest ist der <strong>persönliche Vorrat</strong>.</span></label></li>
+    <li><label><input type="checkbox"><span>Jede Person zieht <strong>1 Plättchen</strong> auf die Hand und hält es geheim.</span></label></li>
+    <li><label><input type="checkbox"><span>Wer zuletzt in Schottland war, beginnt. Sonst entscheidet das Los.</span></label></li>
+  </ol>
+  <ul>
+    <li><strong>Warum die 32 verdeckten Plättchen?</strong> Ein Feld mit einem Plättchen darauf gilt als besetzt (S. 2). Damit wird der Plan für zwei Personen kleiner.</li>
+    <li><strong>Warum die 2 geheimen Plättchen?</strong> Niemand weiß genau, welche Plättchen bei den anderen noch kommen. Du selbst kannst deine beiden jederzeit ansehen.</li>
+    <li><strong>Zu viert</strong> legt jede Person außerdem 3 Energie-Anlagen, 3 Nahrungs-Anlagen und je eine Siedlung mit 2, 3 und 4 Symbolen zurück in die Schachtel. Zu dritt bleibt alles wie zu zweit, nur ohne die 32 verdeckten Plättchen. Mehr dazu in Lektion 5.</li>
+  </ul>
+  <p class="randnotiz">Ob die 32 verdeckten Plättchen neben Burgen oder in Siedlungsgebieten irgendwie mitzählen, sagt die Anleitung nicht. Sie gehören niemandem, also zählen sie für keine Farbe. Das ist eine Folgerung, kein Regeltext.</p>
+
+  <h2>Spielende</h2>
+  <p>Die Partie endet, sobald alle ihre Plättchen aus dem persönlichen Vorrat gelegt haben (S. 4). Zu zweit sind das 34 pro Person: 36 minus die 2 geheimen. Wer die 100 überschreitet, dreht den 100er-Marker um. Bei 200 und 300 nimmt man den 200er/300er-Marker.</p>
+
+  <h2>Schlusswertung in drei Schritten</h2>
+  <ol class="schritte">
+    <li><strong>Unvollständige Siedlungen:</strong> Jedes Siedlungsplättchen in einem Gebiet, das nicht voll ist, bringt so viele Punkte, wie es Symbole hat.</li>
+    <li><strong>Burgen:</strong> 5 Punkte für jede Burg deiner Farbe auf dem Plan.</li>
+    <li><strong>Missionskarten:</strong> Alle decken auf und vergleichen. Erfüllte Bedingungen bringen die Punkte auf der Karte, auch bei Gleichstand. Kathedralenbonus: 3 Punkte ohne Bedingung.</li>
+  </ol>
+  <p><strong>Gleichstand um den Sieg:</strong> Wer von den Beteiligten das <strong>Edinburgh Castle</strong> kontrolliert, gewinnt. Kontrolliert es keine der beteiligten Personen, gewinnt, wer <strong>Stirling Castle</strong> kontrolliert, „auch wenn dieser Spieler nicht am Gleichstand um den 1. Platz beteiligt war“ (S. 4). Beide Burgen sind auf dem Plan mit einem weißen Kleeblatt markiert.</p>
+  <p class="randnotiz">Das heißt: Zu dritt kann bei einem Gleichstand an der Spitze die dritte Person gewinnen. Die Anleitung sagt es ausdrücklich. Kündige es vorher an, sonst gibt es am Ende Streit. <span class="praxis">Erklärhilfe</span></p>
+
+  <h2>Der Ablauf zum Erklären</h2>
+  <p>Wer erklärt, will alles auf einmal sagen. Hilfreicher ist eine feste Reihenfolge: erst das Ziel, dann der Zug, dann die Wertungen von einfach nach schwer. Die Ausnahmen kommen zuletzt. Den Ablauf gibt es auch als <a href="../reference/erklaerskript.html">druckbares Erklärskript</a>.</p>
+  <ol class="schritte">
+    <li><strong>Worum es geht</strong> (1 Satz): Wir bauen Schottland wieder auf und sammeln Punkte mit Anlagen, Siedlungen, Burgen und geheimen Missionen.</li>
+    <li><strong>Der Zug:</strong> ein Plättchen auf der Hand, legen, werten, nachziehen.</li>
+    <li><strong>Wohin:</strong> Symbol passt zum Feld. Keine Anlegepflicht, und das ist anders als bei Carcassonne.</li>
+    <li><strong>Anlagen:</strong> sofort so viele Punkte, wie die eigene Gruppe groß ist.</li>
+    <li><strong>Siedlungen:</strong> erst, wenn das Gebiet voll ist. Wer abschließt, verliert den Gleichstand.</li>
+    <li><strong>Burgen:</strong> meiste Nachbarn. Anlagen entscheiden den Gleichstand. 5 Punkte am Ende.</li>
+    <li><strong>Kathedralen:</strong> einmal pro Kathedrale eine geheime Mission.</li>
+    <li><strong>Ende:</strong> wenn alle Plättchen liegen. Dann folgt die Schlusswertung mit Edinburgh und Stirling als Gleichstandsregel.</li>
+  </ol>
+  <ul>
+    <li>Baue vorher auf und zeig beim Erklären auf echte Felder. <span class="praxis">Erklärhilfe</span></li>
+    <li>Häfen, die Ausweichregel für Anlagen und die Einzelheiten zum Gleichstand bei drei Personen erklärst du erst, wenn sie zum ersten Mal vorkommen. <span class="praxis">Erklärhilfe</span></li>
+    <li>Spiel offen: In der ersten Partie dürfen alle ihr Handplättchen zeigen und gemeinsam überlegen. <span class="praxis">Erklärhilfe</span></li>
+  </ul>
+  <p class="randnotiz">Die Reihenfolge und die Tipps sind ein Vorschlag von Sokrates, keine Vorgabe aus der Anleitung.</p>
+
+  <hr>
+
+  <h2>Übung: Was gilt?</h2>
+  <form class="quiz" data-hinweis="Noch nicht. Schau im Kopf noch einmal auf Aufbau und Schlusswertung.">
+    <fieldset data-richtig="b">
+      <legend>1. Ihr spielt zu zweit. Was passiert mit einer unbenutzten Farbe?</legend>
+      <label><input type="radio" name="q1" value="a"> Sie bleibt komplett in der Schachtel</label>
+      <label><input type="radio" name="q1" value="b"> 32 Plättchen verdeckt auf markierte Felder</label>
+      <label><input type="radio" name="q1" value="c"> Jede Person bekommt 18 Plättchen dazu</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Die verdeckten Plättchen besetzen Felder und machen den Plan für zwei Personen kleiner.</p>
+    </fieldset>
+
+    <fieldset data-richtig="c">
+      <legend>2. Was passiert mit den zwei Plättchen, die du beim Aufbau beiseitelegst?</legend>
+      <label><input type="radio" name="q2" value="a"> Werden in der letzten Runde gelegt</label>
+      <label><input type="radio" name="q2" value="b"> Bringen am Ende je einen Punkt</label>
+      <label><input type="radio" name="q2" value="c"> Bleiben aus dem Spiel, ansehen erlaubt</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Sie werden in dieser Partie nicht verwendet. Du darfst sie jederzeit ansehen, die anderen nicht.</p>
+    </fieldset>
+
+    <fieldset data-richtig="a">
+      <legend>3. Wie viele Plättchen legt jede Person in einer Partie zu viert?</legend>
+      <label><input type="radio" name="q3" value="a"> 25 Plättchen</label>
+      <label><input type="radio" name="q3" value="b"> 27 Plättchen</label>
+      <label><input type="radio" name="q3" value="c"> 34 Plättchen</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>36 minus 9 zurück in die Schachtel (3 + 3 + 3) ergibt 27. Davon 2 geheim beiseite, bleiben 25.</p>
+    </fieldset>
+
+    <fieldset data-richtig="b">
+      <legend>4. Und zu zweit?</legend>
+      <label><input type="radio" name="q4" value="a"> 36 Plättchen</label>
+      <label><input type="radio" name="q4" value="b"> 34 Plättchen</label>
+      <label><input type="radio" name="q4" value="c"> 32 Plättchen</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Alle 36 der eigenen Farbe, minus die 2 geheimen. Die 32 verdeckten Plättchen gehören der unbenutzten Farbe.</p>
+    </fieldset>
+
+    <fieldset data-richtig="c">
+      <legend>5. Wann endet die Partie?</legend>
+      <label><input type="radio" name="q5" value="a"> Wenn der Missionsstapel aufgebraucht ist</label>
+      <label><input type="radio" name="q5" value="b"> Wenn jemand 100 Punkte erreicht hat</label>
+      <label><input type="radio" name="q5" value="c"> Wenn alle ihren Vorrat gelegt haben</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Erst wenn alle Plättchen aus allen persönlichen Vorräten auf dem Plan liegen, folgt die Schlusswertung.</p>
+    </fieldset>
+
+    <fieldset data-richtig="a">
+      <legend>6. Schlusswertung: Du hast 3 Burgen, eine erfüllte Mission über 5 Punkte, einen Kathedralenbonus und ein Plättchen mit 2 Symbolen in einer unvollständigen Siedlung.</legend>
+      <label><input type="radio" name="q6" value="a"> 25 Punkte</label>
+      <label><input type="radio" name="q6" value="b"> 22 Punkte</label>
+      <label><input type="radio" name="q6" value="c"> 20 Punkte</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>2 (Siedlung) + 15 (3 Burgen × 5) + 5 (Mission) + 3 (Kathedralenbonus) = 25.</p>
+    </fieldset>
+
+    <fieldset data-richtig="b">
+      <legend>7. Zu zweit, Gleichstand an Punkten. Blau kontrolliert Edinburgh Castle, Pink kontrolliert Stirling Castle.</legend>
+      <label><input type="radio" name="q7" value="a"> Pink, wegen Stirling Castle</label>
+      <label><input type="radio" name="q7" value="b"> Blau, wegen Edinburgh Castle</label>
+      <label><input type="radio" name="q7" value="c"> Beide, der Gleichstand bleibt</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Edinburgh kommt zuerst. Stirling zählt nur, wenn keine der beteiligten Personen Edinburgh hat.</p>
+    </fieldset>
+
+    <fieldset data-richtig="a">
+      <legend>8. Zu dritt: Blau und Pink liegen punktgleich vorn. Edinburgh gehört keiner der beiden. Beige kontrolliert Stirling Castle.</legend>
+      <label><input type="radio" name="q8" value="a"> Beige, obwohl Beige weniger Punkte hat</label>
+      <label><input type="radio" name="q8" value="b"> Blau und Pink gewinnen beide gemeinsam</label>
+      <label><input type="radio" name="q8" value="c"> Niemand, ihr spielt eine weitere Runde</label>
+      <p class="rueckmeldung" aria-live="polite"></p>
+      <p class="erklaerung" hidden>Die Anleitung sagt es ausdrücklich: Stirling gewinnt, auch wenn diese Person nicht am Gleichstand beteiligt ist. Kündige das vorher an.</p>
+    </fieldset>
+
+    <p class="ergebnis" aria-live="polite"></p>
+  </form>
+
+  <div class="kasten">
+    <p><strong>Die Generalprobe.</strong> Bau die Partie zu zweit mit der Checkliste auf und spiel allein mit beiden Farben etwa zehn Züge. Sprich jeden Zug laut aus, also wohin das Plättchen kommt und was es bringt. Dann räum ab, nimm das <a href="../reference/erklaerskript.html">Erklärskript</a> und erkläre das Spiel einmal vollständig. Stopp die Zeit, gut sind etwa fünf Minuten.</p>
+    <p>Lies außerdem einmal alle 32 Missionskarten. Dann kannst du die Fragen dazu am Tisch beantworten, ohne deine eigenen Karten zu verraten.</p>
+  </div>
+
+  <div class="kasten quelle">
+    <p><a href="https://frostedgames.de/wp-content/uploads/2025/06/Rebirth_Rulebook_Schottland_WEB.pdf">Anleitung Schottland (Frosted Games)</a>, Seite 2 (Spielaufbau) und Seite 4 (Spielende, Schlusswertung). Lies beim Aufbau mit dem Bild auf Seite 2 nach, welche Felder die 32 verdeckten Plättchen bekommen.</p>
+  </div>
+
+  <p class="fragen">Ist bei der Generalprobe eine Frage aufgetaucht, die keine Lektion beantwortet? Schreib sie Sokrates auf, bevor du die Familie an den Tisch holst.</p>
+
+  <nav class="lektion">
+    <a href="0003-burgen-und-kathedralen.html">← Lektion 3: Anlagen holen Burgen</a>
+    <a href="../reference/erklaerskript.html">Erklärskript →</a>
+  </nav>
+</main>
+<script src="../../assets/quiz.js"></script>
+</body>
+</html>
