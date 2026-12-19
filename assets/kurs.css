@@ -99,6 +99,19 @@ dl.zeitplan dd { margin: 0; }
 .reihenfolge .wackeln { animation: wackeln .3s; border-color: var(--fail); color: var(--fail); }
 @keyframes wackeln { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 
+/* Umschreib-Trainer (umschreiben.js) */
+.umschreiben { font-family: var(--sans); font-size: 1rem; border: 1px solid var(--rule); border-radius: 4px; padding: 1rem; margin: 1.5rem 0; }
+.umschreiben .vorher { margin: 0 0 .6rem; font: italic 1.05rem/1.5 var(--serif); }
+.umschreiben .vorher::before { content: "Vorher: "; font: 600 .8rem var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-style: normal; }
+.umschreiben textarea { width: 100%; min-height: 4.5rem; font: 1rem/1.45 var(--sans); padding: .5rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); color: var(--text); }
+.umschreiben button { font: inherit; margin-top: .5rem; padding: .45rem 1rem; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 4px; cursor: pointer; }
+.umschreiben .scan { margin: .6rem 0 0; min-height: 1.4em; }
+.umschreiben .scan mark { background: transparent; color: var(--fail); font-weight: 600; }
+.umschreiben .scan.sauber { color: var(--ok); }
+.umschreiben .muster { margin: .6rem 0 0; padding: .6rem .8rem; background: var(--box); border-radius: 4px; }
+.umschreiben .muster > :first-child { margin-top: 0; }
+.umschreiben .muster > :last-child { margin-bottom: 0; }
+
 /* Navigation */
 nav.lektion { font-family: var(--sans); font-size: .9rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 3rem; }
 
