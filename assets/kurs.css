@@ -112,6 +112,29 @@ dl.zeitplan dd { margin: 0; }
 .umschreiben .muster > :first-child { margin-top: 0; }
 .umschreiben .muster > :last-child { margin-bottom: 0; }
 
+/* Druckkarte: kompakter Zettel zum Ausdrucken (eine A4-Seite) */
+.druckkarte { font: .95rem/1.4 var(--sans); }
+.druckkarte h1 { font: 400 1.6rem/1.2 var(--serif); }
+.druckkarte h2 { font: 600 .8rem var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); font-style: normal; margin: 1.1rem 0 .35rem; }
+.druckkarte ul, .druckkarte ol { margin: 0; padding-left: 1.2rem; }
+.druckkarte li { margin: .15rem 0; }
+.druckkarte .spalten { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; }
+.druckkarte .satz { font-style: italic; }
+.druckkarte table.strichliste { font: inherit; }
+.druckkarte table.strichliste td { height: 1.6rem; border: 1px solid var(--rule); }
+.druckkarte table.strichliste td:first-child { width: 42%; border-left: 0; }
+.druckkarte .zeile { border-bottom: 1px solid var(--rule); height: 1.7rem; }
+.druckkarte .zeile span { font-size: .8rem; color: var(--muted); }
+@media (max-width: 40rem) { .druckkarte .spalten { grid-template-columns: 1fr; } }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .druckkarte { font-size: 9.5pt; }
+  .druckkarte h1 { font-size: 16pt; }
+  .druckkarte .untertitel { margin-bottom: .6rem; }
+  .druckkarte .spalten { grid-template-columns: 1fr 1fr; }
+  .druckkarte table.strichliste td, .druckkarte .zeile { border-color: #999; }
+}
+
 /* Navigation */
 nav.lektion { font-family: var(--sans); font-size: .9rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 3rem; }
 
