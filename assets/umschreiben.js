@@ -6,6 +6,8 @@
    Der Baustein ergänzt Textfeld und Knopf. „Prüfen“ sucht im eigenen Text nach
    Signalwörtern (Slang, Verstärker, Weichmacher, Zögern, Zeichen) und zeigt danach
    die Musterlösung. Zusätzliche Wörter: data-marker="wort1|wort2" am Container.
+   Zusätzliche Wertungen (Gruppe Verstärker): data-verstaerker="wort1|wort2".
+   Mit data-beleg meldet der Baustein auch, wenn der Text keine Zahl enthält.
    Die Treffer sind Hinweise zum Prüfen, kein Urteil. Nichts wird gespeichert. */
 (function () {
   var GRUPPEN = {
@@ -20,10 +22,12 @@
     return new RegExp("(?<![\\p{L}])(" + woerter.map(escape).join("|") + ")(?![\\p{L}])", "giu");
   }
 
-  function scanne(text, extra) {
+  var ZAHL = /\d|(?<!\p{L})(zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|hundert|tausend|halbiert|verdoppelt|hälfte|doppelt|drittel|viertel)(?!\p{L})/iu;
+
+  function scanne(text, extra, wertungen) {
     var funde = [];
     Object.keys(GRUPPEN).forEach(function (gruppe) {
-      var liste = GRUPPEN[gruppe].concat(gruppe === "Slang" ? extra : []);
+      var liste = GRUPPEN[gruppe].concat(gruppe === "Slang" ? extra : gruppe === "Verstärker" ? wertungen : []);
       var treffer = text.match(muster(liste));
       if (treffer) funde.push([gruppe, Array.from(new Set(treffer.map(function (t) { return t.toLowerCase(); })))]);
     });
@@ -34,6 +38,7 @@
 
   document.querySelectorAll(".umschreiben").forEach(function (box) {
     var extra = (box.dataset.marker || "").split("|").filter(Boolean);
+    var wertungen = (box.dataset.verstaerker || "").split("|").filter(Boolean);
     var loesung = box.querySelector(".muster");
     var feld = document.createElement("textarea");
     feld.placeholder = "Deine Fassung für die Geschäftsleitung …";
@@ -51,7 +56,8 @@
     knopf.addEventListener("click", function () {
       var text = feld.value.trim();
       if (!text) { scan.className = "scan"; scan.textContent = "Schreib zuerst deine Fassung, dann prüfen."; return; }
-      var funde = scanne(text, extra);
+      var funde = scanne(text, extra, wertungen);
+      var ohneZahl = "beleg" in box.dataset && !ZAHL.test(text);
       scan.innerHTML = "";
       if (!funde.length) {
         scan.className = "scan sauber";
@@ -66,6 +72,10 @@
           m.textContent = f[1].join(", ");
           scan.appendChild(m);
         });
+      }
+      if (ohneZahl) {
+        scan.className = "scan";
+        scan.appendChild(document.createTextNode(" Keine Zahl gefunden: Woran sieht man es?"));
       }
       if (loesung) loesung.hidden = false;
     });
