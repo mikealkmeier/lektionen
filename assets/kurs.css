@@ -125,6 +125,13 @@ dl.zeitplan dd { margin: 0; }
 .ausreden .muster > :first-child { margin-top: 0; }
 .ausreden .muster > :last-child { margin-bottom: 0; }
 
+/* Abruf-Frage zum Aufdecken: <details class="abruf"><summary>Frage</summary>Antwort</details> */
+.abruf { border: 1px solid var(--rule); border-radius: 4px; padding: .8rem 1rem; margin: .8rem 0; }
+.abruf summary { cursor: pointer; font: 600 1rem/1.45 var(--sans); }
+.abruf summary::marker { color: var(--accent); }
+.abruf[open] summary { padding-bottom: .6rem; margin-bottom: .6rem; border-bottom: 1px solid var(--rule); }
+.abruf > :last-child { margin-bottom: 0; }
+
 /* Druckkarte: kompakter Zettel zum Ausdrucken (eine A4-Seite) */
 .druckkarte { font: .95rem/1.4 var(--sans); }
 .druckkarte h1 { font: 400 1.6rem/1.2 var(--serif); }
