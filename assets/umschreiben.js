@@ -7,6 +7,8 @@
    Signalwörtern (Slang, Verstärker, Weichmacher, Zögern, Zeichen) und zeigt danach
    die Musterlösung. Zusätzliche Wörter: data-marker="wort1|wort2" am Container.
    Zusätzliche Wertungen (Gruppe Verstärker): data-verstaerker="wort1|wort2".
+   Wörter, um die es in der Übung geht (Gruppe Wortwahl): data-regel="wort1|wort2".
+   Eigener Text im leeren Feld: data-platzhalter="…".
    Mit data-beleg meldet der Baustein auch, wenn der Text keine Zahl enthält.
    Die Treffer sind Hinweise zum Prüfen, kein Urteil. Nichts wird gespeichert. */
 (function () {
@@ -24,13 +26,15 @@
 
   var ZAHL = /\d|(?<!\p{L})(zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|hundert|tausend|halbiert|verdoppelt|hälfte|doppelt|drittel|viertel)(?!\p{L})/iu;
 
-  function scanne(text, extra, wertungen) {
+  function scanne(text, extra, wertungen, regel) {
     var funde = [];
     Object.keys(GRUPPEN).forEach(function (gruppe) {
       var liste = GRUPPEN[gruppe].concat(gruppe === "Slang" ? extra : gruppe === "Verstärker" ? wertungen : []);
       var treffer = text.match(muster(liste));
       if (treffer) funde.push([gruppe, Array.from(new Set(treffer.map(function (t) { return t.toLowerCase(); })))]);
     });
+    var wortwahl = regel.length && text.match(muster(regel));
+    if (wortwahl) funde.unshift(["Wortwahl", Array.from(new Set(wortwahl.map(function (t) { return t.toLowerCase(); })))]);
     var zeichen = text.match(/:-?\)|;-?\)|:-?D|!{2,}|\p{Extended_Pictographic}/gu);
     if (zeichen) funde.push(["Zeichen", Array.from(new Set(zeichen))]);
     return funde;
@@ -39,9 +43,10 @@
   document.querySelectorAll(".umschreiben").forEach(function (box) {
     var extra = (box.dataset.marker || "").split("|").filter(Boolean);
     var wertungen = (box.dataset.verstaerker || "").split("|").filter(Boolean);
+    var regel = (box.dataset.regel || "").split("|").filter(Boolean);
     var loesung = box.querySelector(".muster");
     var feld = document.createElement("textarea");
-    feld.placeholder = "Deine Fassung für die Geschäftsleitung …";
+    feld.placeholder = box.dataset.platzhalter || "Deine Fassung für die Geschäftsleitung …";
     feld.setAttribute("aria-label", "Deine Fassung");
     var knopf = document.createElement("button");
     knopf.type = "button";
@@ -56,7 +61,7 @@
     knopf.addEventListener("click", function () {
       var text = feld.value.trim();
       if (!text) { scan.className = "scan"; scan.textContent = "Schreib zuerst deine Fassung, dann prüfen."; return; }
-      var funde = scanne(text, extra, wertungen);
+      var funde = scanne(text, extra, wertungen, regel);
       var ohneZahl = "beleg" in box.dataset && !ZAHL.test(text);
       scan.innerHTML = "";
       if (!funde.length) {
